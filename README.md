@@ -26,9 +26,11 @@ End-to-end analytics project on food delivery order history data covering data c
 
 ```text
 food-delivery-analytics-dashboard/
+├── dashboard/
+│   └── food_delivery_dashboard.pbix
 ├── data/
 │   └── order_history_kaggle_data.csv
 └── README.md
 ```
 
-> *Note: Data cleaning scripts, SQL queries, and the Power BI dashboard file (`.pbix`) will be added in upcoming commits.*
+> *Note: Data cleaning scripts, SQL queries, and the completed Power BI dashboard file (`.pbix`) will be added in upcoming commits (currently a blank placeholder).*
