@@ -10,7 +10,7 @@ End-to-end analytics project on food delivery order history data covering data c
 
 ## Dataset
 
-- **File:** `data/order_history_kaggle_data.csv`
+- **File:** `data/raw/food_delivery.csv`
 - **Records:** 21,321 rows, 29 columns
 - **Source:** [Food Delivery Order History Data – Kaggle](https://www.kaggle.com/datasets/sujalsuthar/food-delivery-order-history-data)
 - **Includes:** Restaurant & location details, order ID/timestamps/status, items, bill & discount breakdown, ratings/reviews, cancellations, KPT duration, rider wait time, complaints, and customer IDs.
@@ -19,6 +19,7 @@ End-to-end analytics project on food delivery order history data covering data c
 
 - Python
 - SQL
+- Excel
 - Power BI
 - DAX
 
@@ -26,11 +27,30 @@ End-to-end analytics project on food delivery order history data covering data c
 
 ```text
 food-delivery-analytics-dashboard/
-├── dashboard/
-│   └── food_delivery_dashboard.pbix
 ├── data/
-│   └── order_history_kaggle_data.csv
+│   ├── raw/
+│   │   └── food_delivery.csv
+│   ├── processed/
+│   │   └── cleaned_orders.csv
+│   └── rejected/
+├── notebooks/
+│   ├── 01_data_profiling.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   └── 03_eda.ipynb
+├── excel/
+│   └── data_validation.xlsx
+├── sql/
+│   ├── 01_database_setup.sql
+│   ├── 02_data_validation.sql
+│   ├── 03_business_analysis.sql
+│   └── 04_advanced_analysis.sql
+├── powerbi/
+│   └── Food_Delivery_Analytics.pbix
+├── screenshots/
+├── reports/
+│   ├── data_quality_report.csv
+│   └── weekly_business_report.md
 └── README.md
 ```
 
-> *Note: Data cleaning scripts, SQL queries, and the completed Power BI dashboard file (`.pbix`) will be added in upcoming commits (currently a blank placeholder).*
+> *Note: Currently only the raw dataset (`data/raw/food_delivery.csv`) is populated; the notebooks, SQL scripts, Excel workbook, reports, screenshots, and Power BI dashboard (`.pbix`) are blank placeholders to be filled in upcoming commits.*
