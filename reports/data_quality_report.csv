@@ -1,0 +1,30 @@
+,data_type,missing_count,missing_percentage,unique_values
+Restaurant ID,int64,0,0.0,21
+Restaurant name,object,0,0.0,6
+Subzone,object,0,0.0,8
+City,object,0,0.0,1
+Order ID,int64,0,0.0,21321
+Order Placed At,object,0,0.0,19114
+Order Status,object,0,0.0,6
+Delivery,object,0,0.0,1
+Distance,object,0,0.0,22
+Items in order,object,0,0.0,6123
+Instructions,object,20601,96.62304769945125,631
+Discount construct,object,5498,25.786782983912577,527
+Bill subtotal,float64,0,0.0,1807
+Packaging charges,float64,0,0.0,2727
+Restaurant discount (Promo),float64,0,0.0,700
+"Restaurant discount (Flat offs, Freebies & others)",float64,0,0.0,318
+Gold discount,float64,0,0.0,29
+Brand pack discount,float64,0,0.0,415
+Total,float64,0,0.0,3147
+Rating,float64,18830,88.31668308240702,5
+Review,object,21025,98.61169738755218,293
+Cancellation / Rejection reason,object,21135,99.12762065569157,5
+Restaurant compensation (Cancellation),float64,21188,99.37620186670418,114
+Restaurant penalty (Rejection),float64,21318,99.98592936541438,1
+KPT duration (minutes),float64,295,1.3836124009192814,2415
+Rider wait time (minutes),float64,168,0.7879555367947094,311
+Order Ready Marked,object,0,0.0,3
+Customer complaint tag,object,20852,97.80029079311477,5
+Customer ID,object,0,0.0,11607

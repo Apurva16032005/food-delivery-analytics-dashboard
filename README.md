@@ -53,4 +53,4 @@ food-delivery-analytics-dashboard/
 └── README.md
 ```
 
-> *Note: Currently only the raw dataset (`data/raw/food_delivery.csv`) is populated; the notebooks, SQL scripts, Excel workbook, reports, screenshots, and Power BI dashboard (`.pbix`) are blank placeholders to be filled in upcoming commits.*
+> *Note: Data profiling, cleaning, and EDA notebooks, the cleaned dataset (`data/processed/cleaned_orders.csv`), and the data quality report (`reports/data_quality_report.csv`) are complete. SQL scripts, Excel validation workbook, weekly business report, screenshots, and the Power BI dashboard (`.pbix`) will be added in upcoming commits.*
